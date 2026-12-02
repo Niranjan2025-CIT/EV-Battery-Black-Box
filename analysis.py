@@ -1,9 +1,12 @@
 import pandas as pd
 import numpy as np
 
-DATA_PATH = r"data\events.parquet"
 
-CONTEXT_WINDOW = 10  # rows before/after an incident to include as context
+BASE_DIR = Path(__file__).resolve().parent
+
+DATA_PATH = BASE_DIR / "data" / "events.parquet"
+
+CONTEXT_WINDOW = 10 
 
 
 def load_data() -> pd.DataFrame:
