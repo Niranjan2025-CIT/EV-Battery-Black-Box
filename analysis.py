@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 
-DATA_PATH = r"data\events_holdout_aam15.parquet"
+DATA_PATH = r"data\events.parquet"
 
 CONTEXT_WINDOW = 10  # rows before/after an incident to include as context
 
